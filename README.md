@@ -95,3 +95,12 @@ Here’s a quick guide to keep things smooth:
 
 🚀 Let’s build something amazing together! 🚀
 
+## Stay up to date with latest features and bug fixes
+
+To stay up to date with the latest features, bug fixes, and releases, make sure to star and subscribe to release notifications on the the repositories from the table above. Here's how:
+
+- 📌 Navigate to the repository/repositories for the SDKs you use in your app.
+- ⭐ **Star the repository**: Click the "Star" button at the top right of the repository page to show your support and get updates.
+- 🔔 **Subscribe to release notifications**: Click the "Watch" button (also at the top right) and select "Release only" to get notified of new releases and updates.
+
+By starring and subscribing, you'll be notified of any new changes or updates as soon as they are available, including betas and experimental updates.
