@@ -18,7 +18,6 @@ Each platform has its own dedicated repository for contributions, feature-reques
 | React Native | [GitHub repo](https://github.com/adobe/aepsdk-react-native) | [Test app](https://github.com/adobe/aepsdk-react-native/tree/main/apps) |
 | Flutter | [GitHub repo](https://github.com/adobe/aepsdk_flutter) | [Test app](https://github.com/adobe/aepsdk_flutter/tree/main/example)
 | Roku | [GitHub repo](https://github.com/adobe/aepsdk-roku) | [Test app](https://github.com/adobe/aepsdk-roku/tree/main/sample)
-| Web | [GitHub repo](https://github.com/adobe/alloy) | [Test app](https://github.com/adobe/alloy-samples)
 
 #### iOS & tvOS repositories
 <details id="ios-repositories"> 
