@@ -3,9 +3,8 @@
 Hey there, awesome developer! 👋 Welcome to our Developer Community Hub – the one-stop place for all your questions, discussions, feature ideas, and collaborations. Whether you're building on iOS, Android, Web, or anything in between, you're in the right place!
 
 - 🔗 [Official Developer Docs](https://sdkdocs.com/) – Get started with our APIs & SDKs
-- 💡 [GitHub Discussions]() – Ask questions, share ideas & use-cases
+- 💡 [GitHub Discussions](https://github.com/adobe/aepsdk-developer-hub/discussions) – Ask questions, share ideas & use-cases
 - 🛠 [Contribute to our SDKs](#sdk-repositories) – Start contributing and help improve our tools
-
 
 ## 🔗 SDK Repositories
 
@@ -82,15 +81,19 @@ We encourage you to:
 - ✔️ Discuss **new feature ideas**
 - ✔️ Help fellow developers – **collaboration makes us stronger**! 💪
 
-Head over to [GitHub Discussions]() and get involved! 🎉
+Head over to [GitHub Discussions](https://github.com/adobe/aepsdk-developer-hub/discussions) and get involved! 🎉
+
+> [!IMPORTANT]  
+> The forward-looking comments in these public discussion threads do not represent a commitment, guarantee, obligation or promise to deliver any Adobe product or feature, or to deliver any product and feature by any particular date, and are intended for collaboration and outlining general development plans.
+
 
 ## 📝 How to Contribute
 Here’s a quick guide to keep things smooth:
 
-- **Have a question?** → Post it in [Discussions]().
+- **Have a question?** → Post it in [Discussions](https://github.com/adobe/aepsdk-developer-hub/discussions).
 - **Request a feature?** → Post in [Feature Requests]().
 - **Found a bug?** → Report it in the **correct SDK repo** (see table above).
-- **Want to contribute?** → Check out our [Contribution Guide]() and start coding!
+- **Want to contribute?** → Check out our [Contribution Guide](CONTRIBUTING.md) and start coding!
 
 🚀 Let’s build something amazing together! 🚀
 
