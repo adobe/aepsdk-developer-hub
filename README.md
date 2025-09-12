@@ -91,7 +91,7 @@ Head over to [GitHub Discussions](https://github.com/adobe/aepsdk-developer-hub/
 Here’s a quick guide to keep things smooth:
 
 - **Have a question?** → Post it in [Discussions](https://github.com/adobe/aepsdk-developer-hub/discussions).
-- **Request a feature?** → Post in [Feature Requests]().
+- **Request a feature?** → Post your [Ideas](https://github.com/adobe/aepsdk-developer-hub/discussions/categories/ideas) here.
 - **Found a bug?** → Report it in the **correct SDK repo** (see table above).
 - **Want to contribute?** → Check out our [Contribution Guide](CONTRIBUTING.md) and start coding!
 
